@@ -1,4 +1,4 @@
-### Modelagem de Software Orientado a Objetos - Projeto 2
+# Modelagem de Software Orientado a Objetos - Projeto 2
 
 ## Integrantes do Grupo:
 
