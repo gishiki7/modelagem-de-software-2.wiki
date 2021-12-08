@@ -1,10 +1,10 @@
-## Apenas checar os valores
+## Checar os valores
 
 ![](https://github.com/gishiki7/modelagem-de-software-2/blob/main/wiki-images/ChecarValores.jpg)
 
 ***
 
-## Alterar os valores
+## Informar e Aprovar os valores
 
 ![](https://github.com/gishiki7/modelagem-de-software-2/blob/main/wiki-images/AlterarValores.jpg)
 
